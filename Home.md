@@ -12,12 +12,14 @@ Il a eu lieu pour la première fois en présentiel et à distance, le 10 septemb
 <p align="center"> 75005 Paris, FRANCE </p>
 
 
-Pour présenter le contexte de cet atelier Axel a réalisé une vidéo Mastercraft que vous pouvez regarder ici
-Dans le cadre de la collaboration avec datacraft, Axel a réalisé une vidéo mastercraft que vous
-
-[![Mastercraft d'Axel](https://www.youtube.com/watch?v=EfFIxMpth0I/0.jpg)](https://www.youtube.com/watch?v=EfFIxMpth0I)
-
 <!--- Mastercraft d'Axel : https://www.youtube.com/watch?v=18RjGv6TYbU --->
+Pour présenter le contexte de cet atelier Axel a réalisé une vidéo Mastercraft que vous pouvez regarder [ici](https://www.youtube.com/watch?v=kXMiIOVGY18)
+
+<p align="center"> <a href="http://www.youtube.com/watch?feature=player_embedded&v=kXMiIOVGY18
+" target="_blank"><img src="http://img.youtube.com/vi/kXMiIOVGY18/0.jpg" 
+alt="Axel's mastercraft" width="240" height="180" border="10" /></a> </p>
+
+---
 
 Au programme:
 
