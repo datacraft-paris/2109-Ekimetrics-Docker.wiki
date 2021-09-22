@@ -4,14 +4,15 @@
 
 # Industrialisation de votre app data science
 
-Cet atelier a été animé par **Axel Richier**, Senior Data Engineer chez Ekimetrics.
+Cet atelier a été animé par **Axel Richier**, Senior Data Engineer chez **Ekimetrics**.
 Il a eu lieu pour la première fois en présentiel et à distance, le 10 septembre 2021 dans les locaux de datacrat Paris,
 <p align="center"> Sorbonne Center for Artificial Intelligence (SCAI) </p>
 <p align="center"> 4 place Jussieu </p>
 <p align="center"> 75005 Paris, FRANCE </p>
 
+---
 
-<!--- Mastercraft d'Axel : https://www.youtube.com/watch?v=18RjGv6TYbU --->
+<!--- Ceci est un commentaire - Mastercraft d'Axel : https://www.youtube.com/watch?v=18RjGv6TYbU --->
 Pour présenter le contexte de cet atelier Axel a réalisé une vidéo Mastercraft que vous pouvez regarder [ici](https://www.youtube.com/watch?v=kXMiIOVGY18).
 <p align="center"> <a href="http://www.youtube.com/watch?feature=player_embedded&v=kXMiIOVGY18
 " target="_blank"><img src="http://img.youtube.com/vi/kXMiIOVGY18/0.jpg" 
@@ -19,13 +20,11 @@ alt="Axel's mastercraft" width="240" height="180" border="10" /></a> </p>
 
 ---
 
-
-Au programme:
-
-    Présentation des containers et de leurs avantages
-    Containerisation d’une app utilisant le framework Streamlit
-    Conseils et méthodes d’optimisation Docker
-    Utilisation de docker-compose en phase de développement
-    Déploiement de l’app dans le cloud
-    Automatisation du déploiement
+Le programme de l'atelier était le suivant :
+1. Présentation des containers et de leurs avantages
+1. Containerisation d’une app utilisant le framework Streamlit
+1. Conseils et méthodes d’optimisation Docker
+1. Utilisation de docker-compose en phase de développement
+1. Déploiement de l’app dans le cloud
+1. Automatisation du déploiement
 
