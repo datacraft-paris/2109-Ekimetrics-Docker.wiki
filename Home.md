@@ -10,13 +10,9 @@ Il a eu lieu pour la première fois en présentiel et à distance, le 10 septemb
 <p align="center"> 4 place Jussieu </p>
 <p align="center"> 75005 Paris, FRANCE </p>
 
-<p textAlign: 'center'>
-Sorbonne Center for Artificial Intelligence (SCAI)  
-4 place Jussieu  
-75005 Paris, FRANCE  
-</p>
 
 ---
+
 
 [//]: # (This is a comment.)
 <!--- Ceci est un commentaire - Mastercraft d'Axel : https://www.youtube.com/watch?v=18RjGv6TYbU --->
