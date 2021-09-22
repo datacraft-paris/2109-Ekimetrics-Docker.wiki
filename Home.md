@@ -2,7 +2,7 @@
 <img width="250" alt="Ekimetrics" src="https://github.com/datacraft-paris/2109-Ekimetrics-Docker/blob/master/images/logoekigold.png">
 </p>
 
-# Industrialisation de votre app data science
+# Industrialisation de votre app data science : Quand la baleine part dans les nuages !
 
 Cet atelier a été animé par **Axel Richier**, Senior Data Engineer chez **Ekimetrics**.  
 Il a eu lieu pour la première fois en présentiel et à distance, le 10 septembre 2021 dans les locaux de datacrat Paris,
