@@ -2,6 +2,9 @@
 
 Cet atelier a été animé par Axel Richier, senior data engineer, Ekimetrics
 
+[[https://github.com/datacraft-paris/2109-Ekimetrics-Docker/blob/master/images/logoekigold.png|alt=Ekimetrics]]
+
+
 Au programme:
 
     Présentation des containers et de leurs avantages
