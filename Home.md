@@ -5,6 +5,7 @@
 # Industrialisation de votre app data science
 
 Cet atelier a été animé par **Axel Richier**, Senior Data Engineer chez **Ekimetrics**.
+
 Il a eu lieu pour la première fois en présentiel et à distance, le 10 septembre 2021 dans les locaux de datacrat Paris,
 <p align="center"> Sorbonne Center for Artificial Intelligence (SCAI) </p>
 <p align="center"> 4 place Jussieu </p>
