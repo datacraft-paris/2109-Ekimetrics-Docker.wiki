@@ -21,9 +21,13 @@ Pour présenter le contexte de cet atelier Axel a réalisé une vidéo Mastercra
 " target="_blank"><img src="http://img.youtube.com/vi/kXMiIOVGY18/0.jpg" 
 alt="Axel's mastercraft" width="240" height="180" border="10" /></a> </p>
 
+
+Vous pouvez également retrouver le compte GitHub d'Axel [ici](https://github.com/EatZeBaby).
+
 ---
 
-Le programme de l'atelier était le suivant :
+
+La présentation et le travail de cet atelier se décompose selon les points suivants :
 1. Présentation des containers et de leurs avantages
 1. Containerisation d’une app utilisant le framework Streamlit
 1. Conseils et méthodes d’optimisation Docker
