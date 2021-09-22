@@ -22,7 +22,7 @@ Pour présenter le contexte de cet atelier Axel a réalisé une vidéo Mastercra
 alt="Axel's mastercraft" width="240" height="180" border="10" /></a> </p>
 
 
-Vous pouvez également retrouver le compte GitHub d'Axel [ici](https://github.com/EatZeBaby).
+Nous vous invitons également à consulter le [compte GitHub d'Axel](https://github.com/EatZeBaby).
 
 ---
 
