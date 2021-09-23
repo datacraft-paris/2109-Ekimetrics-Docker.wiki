@@ -16,12 +16,12 @@ Il a eu lieu pour la première fois en présentiel et à distance, le 10 septemb
 
 [//]: # (This is a comment.)
 <!--- Ceci est un commentaire - Mastercraft d'Axel : https://www.youtube.com/watch?v=18RjGv6TYbU --->
-Pour présenter le contexte de cet atelier Axel a réalisé une vidéo Mastercraft que vous pouvez regarder [ici](https://www.youtube.com/watch?v=kXMiIOVGY18).
-<p align="center"> <a href="http://www.youtube.com/watch?feature=player_embedded&v=kXMiIOVGY18
-" target="_blank"><img src="http://img.youtube.com/vi/kXMiIOVGY18/0.jpg" 
+Pour présenter le contexte de cet atelier Axel a réalisé une vidéo Mastercraft que vous pouvez regarder [ici](https://www.youtube.com/watch?v=18RjGv6TYbU).
+<p align="center"> <a href="http://www.youtube.com/watch?feature=player_embedded&v=18RjGv6TYbU
+" target="_blank"><img src="http://img.youtube.com/vi/18RjGv6TYbU/0.jpg" 
 alt="Axel's mastercraft" width="240" height="180" border="10" /></a> </p>
 
-De plus l'atelier a été entièrement filmé ! Vous pouvez le retrouver [ici](https://www.youtube.com/watch?v=C7v5lY2G4Os)   
+De plus l'atelier a été entièrement filmé ! Vous pouvez le retrouver [ici](https://www.youtube.com/watch?v=C7v5lY2G4Os).   
 Nous vous invitons également à consulter le [compte GitHub d'Axel](https://github.com/EatZeBaby).
 
 ---
