@@ -21,7 +21,7 @@ Pour présenter le contexte de cet atelier Axel a réalisé une vidéo Mastercra
 " target="_blank"><img src="http://img.youtube.com/vi/kXMiIOVGY18/0.jpg" 
 alt="Axel's mastercraft" width="240" height="180" border="10" /></a> </p>
 
-
+De plus l'atelier a été entièrement filmé ! Vous pouvez le retrouver [ici](https://www.youtube.com/watch?v=C7v5lY2G4Os)   
 Nous vous invitons également à consulter le [compte GitHub d'Axel](https://github.com/EatZeBaby).
 
 ---
