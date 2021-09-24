@@ -10,5 +10,5 @@
 **Xavier Lioneton**, COO and Lead Data Scientist at datacraft-paris - [LinkedIn](https://www.linkedin.com/in/xavier-lioneton/) - Email: xavier.lioneton@datacraft.paris
 
 <p align="center">
-<img width="250" alt="datacraft" src="https://github.com/datacraft-paris/template-recurrent-workshop/blob/main/illustration/datacraft_logo_fluo.png">
+<img width="250" alt="datacraft" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/datacraft_logo_fluo.png">
 </p>
