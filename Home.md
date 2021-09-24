@@ -1,5 +1,5 @@
 <p align="center">
-<img width="250" alt="Ekimetrics" src="https://github.com/datacraft-paris/2109-Ekimetrics-Docker/blob/master/images/logoekigold.png">
+<img width="250" alt="Ekimetrics" src="https://github.com/datacraft-paris/Illustration/blob/master/logos/logoekigold.png">
 </p>
 
 # Industrialisation de votre app data science : Quand la baleine part dans les nuages !
