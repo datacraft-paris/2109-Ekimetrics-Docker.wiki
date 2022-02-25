@@ -34,6 +34,3 @@ La présentation et le travail de cet atelier se décompose selon les points sui
 1. Utilisation de docker-compose en phase de développement
 1. Déploiement de l’app dans le cloud
 1. Automatisation du déploiement
-
-
-[<img src="https://img.youtube.com/vi/lkL3Ve7sDfc/maxresdefault.jpg" width="50%">](https://youtu.be/lkL3Ve7sDfc)
