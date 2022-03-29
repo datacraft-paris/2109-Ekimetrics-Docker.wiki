@@ -27,7 +27,7 @@ Nous vous invitons également à consulter le [compte GitHub d'Axel](https://git
 ---
 
 
-La présentation et le travail de cet atelier se décompose selon les points suivants :
+La présentation et le travail de cet atelier se décomposent selon les points suivants :
 1. Présentation des containers et de leurs avantages
 1. Containerisation d’une app utilisant le framework Streamlit
 1. Conseils et méthodes d’optimisation Docker
